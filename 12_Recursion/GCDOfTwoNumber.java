@@ -13,5 +13,6 @@ public class GCDOfTwoNumber {
         int gcd = gcd(a,b);
         System.out.print("GCD = "+gcd);
 
+        sc.close();
     }
 }

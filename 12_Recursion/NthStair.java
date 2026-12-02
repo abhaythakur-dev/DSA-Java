@@ -11,5 +11,6 @@ public class NthStair {
         System.out.print("Enter a number of Stair = ");
         int n = sc.nextInt();
         System.out.print("Nth Stair = "+countWays(n));
+        sc.close();
     }
 }

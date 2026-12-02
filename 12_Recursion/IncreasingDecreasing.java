@@ -16,7 +16,7 @@ public class IncreasingDecreasing {
         print(n - 1);
         if (n != 1)
             System.out.println(n + " ");
-        
+       
     }
        
 }

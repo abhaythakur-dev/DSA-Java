@@ -11,6 +11,7 @@ public class NthFibonacci {
         int n = sc.nextInt();
 
         System.out.print("Fibonacci = "+nthFibonacci(n));
+        sc.close();
     }
 }
 

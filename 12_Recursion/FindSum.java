@@ -11,5 +11,6 @@ public class FindSum {
         int n = sc.nextInt();
         int sum = findSum(n);
         System.out.println(sum);
+        sc.close();
     }
 }
